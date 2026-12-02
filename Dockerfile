@@ -7,6 +7,10 @@ WORKDIR /app
 # Копируем зависимости и зафиксированные версии
 COPY package.json package-lock.json ./
 
+# onnxruntime-node без nvcc считает, что есть CUDA, и качает GPU-сборку (404).
+# На сервере GPU нет — ставим CPU-вариант.
+ENV npm_config_onnxruntime_node_install_cuda=skip
+
 # Устанавливаем зависимости
 RUN npm ci
 

@@ -11,8 +11,10 @@ async function bootstrap() {
       'http://localhost:3000', 
       'http://localhost:80', 
       'http://localhost',
-      'https://5phm.l.time4vps.cloud',
-      'http://5phm.l.time4vps.cloud'
+      'https://semenov-lab.com',
+      'http://semenov-lab.com',
+      'https://www.semenov-lab.com',
+      'http://www.semenov-lab.com'
     ],
     credentials: true,
   });
